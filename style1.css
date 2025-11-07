@@ -1,0 +1,131 @@
+/* General body styles */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+   background: hsla(18, 76%, 85%, 1);
+
+background: linear-gradient(90deg, hsla(18, 76%, 85%, 1) 0%, hsla(203, 69%, 84%, 1) 100%);
+
+background: -moz-linear-gradient(90deg, hsla(18, 76%, 85%, 1) 0%, hsla(203, 69%, 84%, 1) 100%);
+
+background: -webkit-linear-gradient(90deg, hsla(18, 76%, 85%, 1) 0%, hsla(203, 69%, 84%, 1) 100%);
+
+filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#F6CFBE", endColorstr="#B9DCF2", GradientType=1 );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* The main container for the login form */
+.login-container {
+   background: hsla(30, 47%, 69%, 1);
+
+background: linear-gradient(90deg, hsla(30, 47%, 69%, 1) 0%, hsla(0, 48%, 81%, 1) 33%, hsla(162, 18%, 81%, 1) 100%);
+
+background: -moz-linear-gradient(90deg, hsla(30, 47%, 69%, 1) 0%, hsla(0, 48%, 81%, 1) 33%, hsla(162, 18%, 81%, 1) 100%);
+
+background: -webkit-linear-gradient(90deg, hsla(30, 47%, 69%, 1) 0%, hsla(0, 48%, 81%, 1) 33%, hsla(162, 18%, 81%, 1) 100%);
+
+filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#D6B18C", endColorstr="#E6B7B7", GradientType=1 );
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+/* Styles for the form itself */
+.login-form h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+    text-align: center;
+    font-size: 30px;
+}
+
+.login-form p {
+    margin-bottom: 20px;
+    color: #666;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Grouping for labels and inputs */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+    transition: border-color 0.3s;
+}
+
+/* Style for input fields on focus */
+.input-group input:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+/* Styling for remember me  */
+.remember-me labl{
+    color: #ddd;
+     
+}
+
+/* Style for the submit button */
+button {
+    margin-left: 88px;
+background-image: url(image/button.png);
+  background-color: transparent;
+  color: #088178;
+  border: 0;
+  padding: 8px 46px 7px 39px;
+border-radius: 5px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  font-weight: 15px;
+  font-size: 20px;
+}
+
+/* Hover effect for the button */
+/* button:hover {
+    color:white;
+    background-color: #000;
+
+} */
+
+/* Container for footer links like "Forgot Password?" */
+.form-footer {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.form-footer a {
+    color: #667eea;
+    text-decoration: none;
+    transition: text-decoration 0.3s;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+.form-footer p {
+    margin-top: 15px;
+    color: #666;
+}
